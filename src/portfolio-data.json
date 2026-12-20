@@ -1,0 +1,22 @@
+﻿{
+  "brand": "The Prasanth Dev",
+  "name": "Prashant Sagar",
+  "role": "Aspiring Front-End Developer & AI-Assisted Builder",
+  "location": "New Delhi, India",
+  "email": "prashantsagar683@gmail.com",
+  "experience": "Fresher",
+  "education": "National Institute of Open Schooling (NIOS) — Senior Secondary (2026 - Expected 2027-04)",
+  "projects": [
+    { "name": "AXON-", "status": "In Progress", "link": "https://github.com/prashantdev13/AXON-" },
+    { "name": "Crocodile Dash", "status": "Completed", "link": "https://itch.io" },
+    { "name": "Pulse Shift", "status": "Completed", "link": "https://github.com/prashantdev13/pulse-shift" },
+    { "name": "Short Snap", "status": "Completed", "link": "https://github.com/prashantdev13/short-snap" },
+    { "name": "AEGIS-27", "status": "In Progress", "link": "https://github.com/prashantdev13/AEGIS-27" }
+  ],
+  "achievements": [
+    "Responsive Web Design — freeCodeCamp",
+    "EY-Microsoft AI Skills Passport — EY & Microsoft",
+    "Ethics in the Age of Generative AI — LinkedIn Learning",
+    "Web Designing (3-Month Course) — Career Infotech"
+  ]
+}
